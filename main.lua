@@ -6,6 +6,8 @@
  / /      \___/      \ \/_________/         
  🍊 MANDALİNA STUDIO © 2025 By ProfDrOsman 🍊
     [Automatic Chesee Explosion Model] 
+    github.com/ProfDrOsman
+    github.com/MandalinaStudio
 ]]--
 
 local textchatservice = game:GetService("TextChatService")
@@ -38,4 +40,5 @@ players.PlayerAdded:Connect(function(player)
 		end
 		
 	end)
+
 end)
